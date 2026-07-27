@@ -1,0 +1,26 @@
+[
+    {
+        "username": "hassan",
+        "symbol": "AAPL",
+        "type": "buy",
+        "quantity": 4,
+        "price": 150,
+        "date": "2026-05-05 11:37:51.317836"
+    },
+    {
+        "username": "hassan",
+        "symbol": "GOOGL",
+        "type": "buy",
+        "quantity": 2,
+        "price": 2800,
+        "date": "2026-05-06 11:12:59.331342"
+    },
+    {
+        "username": "hassan",
+        "symbol": "TSLA",
+        "type": "buy",
+        "quantity": 3,
+        "price": 404.11,
+        "date": "2026-05-20 11:59:47.863492"
+    }
+]

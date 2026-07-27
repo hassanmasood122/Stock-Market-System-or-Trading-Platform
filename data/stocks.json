@@ -1,0 +1,17 @@
+[
+    {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": 150
+    },
+    {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": 2800
+    },
+    {
+        "symbol": "TSLA",
+        "name": "Tesla Inc.",
+        "price": 700
+    }
+]
